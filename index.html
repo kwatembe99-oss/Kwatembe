@@ -40,4 +40,55 @@ h1,h2,h3{font-family:Syne,"Arial Black",sans-serif;margin:0;line-height:1}
 .btn{display:inline-block;background:var(--neon);color:#fff;font-weight:700;text-decoration:none;padding:15px 26px;border-radius:99px;font-size:18px;box-shadow:0 0 22px var(--neon)}
 .btn.alt{background:transparent;border:2px solid var(--cyan);box-shadow:0 0 16px var(--cyan)}
 .main{position:relative;z-index:2;background:rgba(2,3,12,.8)}
-.band{overflow:hidden;border-block:2px solid var(--neon);padding:16px 0;white-space:nowr
+.band{overflow:hidden;border-block:2px solid var(--neon);padding:16px 0;white-space:nowrap;box-shadow:0 0 24px rgba(47,123,255,.5)}
+.band div{font:800 clamp(34px,8vw,76px)/1 Syne,sans-serif;color:var(--cyan);text-shadow:0 0 18px var(--neon);will-change:transform}
+section{padding:68px 22px;max-width:1040px;margin:0 auto}
+h2{font-size:clamp(26px,6vw,50px);overflow-wrap:break-word;font-weight:800;margin-bottom:28px;letter-spacing:-.02em;text-shadow:0 0 20px rgba(47,123,255,.7)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));perspective:900px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px;transition:transform .15s ease-out,box-shadow .2s;will-change:transform}
+.card:hover{box-shadow:0 0 28px rgba(47,123,255,.6);border-color:var(--neon)}
+.card h3{font-size:clamp(20px,5.5vw,26px);overflow-wrap:break-word;font-weight:800}
+.price{font:800 clamp(30px,8vw,42px)/1 Syne,sans-serif;overflow-wrap:break-word;color:var(--cyan);margin:12px 0 14px;text-shadow:0 0 16px var(--neon)}
+.card ul{margin:0;padding-left:20px;color:var(--muted)}
+.wide{margin-top:16px}
+.wide ul{columns:2 240px;column-gap:28px}
+.note{color:var(--muted);margin-top:16px;max-width:60ch}
+.areas{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.areas div{border:1px solid var(--line);border-radius:16px;padding:18px;background:var(--panel)}
+.areas b{display:block;font:800 clamp(18px,5vw,24px) Syne,sans-serif}
+.areas span{color:var(--muted)}
+.areas .soon{border-style:dashed}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:16px;max-width:60ch}
+ol li{display:flex;gap:16px;align-items:center}
+ol b{flex:none;width:44px;height:44px;border-radius:50%;border:2px solid var(--cyan);color:var(--cyan);display:grid;place-items:center;font:800 20px Syne,sans-serif;box-shadow:0 0 12px var(--cyan)}
+details{border-bottom:1px solid var(--line);padding:14px 0;max-width:62ch}
+summary{cursor:pointer;font-weight:700}
+details p{margin:8px 0 0;color:var(--muted)}
+footer{position:relative;z-index:2;background:rgba(2,3,12,.9);padding:64px 22px 56px;text-align:center;border-top:2px solid var(--neon)}
+footer h2{margin-bottom:22px}
+footer .btns{justify-content:center}
+footer p{margin:22px 0 0;color:var(--muted)}
+[hidden]{display:none!important}
+.top{gap:10px;flex-wrap:wrap}
+button.btn{border:0;cursor:pointer;font-family:inherit}
+button.btn.alt{border:2px solid var(--cyan)}
+.form{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));max-width:860px}
+.form label{display:grid;gap:6px;font-weight:700;font-size:15px}
+.form input,.form select{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px;width:100%}
+.form input:focus,.form select:focus{border-color:var(--cyan);outline:2px solid var(--cyan)}
+.form button{grid-column:1/-1;justify-self:start}
+.ref{font:800 clamp(22px,7vw,38px)/1.1 Syne,sans-serif;color:var(--cyan);text-shadow:0 0 16px var(--neon);margin:10px 0;overflow-wrap:anywhere}
+.receipt{border:3px solid var(--neon);border-radius:20px;padding:24px;background:var(--panel);box-shadow:0 0 36px rgba(47,123,255,.5);max-width:640px;margin-top:16px}
+.receipt dl{display:grid;grid-template-columns:minmax(100px,max-content) 1fr;gap:8px 16px;margin:16px 0}
+.receipt dt{color:var(--muted)}
+.receipt dd{margin:0;font-weight:700;overflow-wrap:anywhere}
+.status{border:1px solid var(--cyan);border-radius:12px;padding:12px;margin:12px 0}
+.rbtns{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+.loc{grid-column:1/-1;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+#f-locmsg{color:var(--muted);font-size:15px}
+@media (prefers-reduced-motion:reduce){.namebox,.beams i{animation:none}.beams i{opacity:.35}.card{transition:none}}
+</style>
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="beams" aria-hidden="true"><i></i><i></i><i></i><i></i></div>

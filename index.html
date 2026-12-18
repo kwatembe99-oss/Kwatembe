@@ -92,3 +92,218 @@ button.btn.alt{border:2px solid var(--cyan)}
 <body>
 <canvas id="gl" aria-hidden="true"></canvas>
 <div class="beams" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<header class="hero">
+<div class="top"><a href="#book">Book now</a><a href="tel:+27604361528">060 4361 528</a></div>
+<div>
+<div class="namebox"><h1>kwaTembe</h1></div>
+<p>Mobile car wash. We come to you in Empangeni.</p>
+<div class="btns"><a class="btn" href="tel:+27604361528">Call 060 4361 528</a><a class="btn alt" href="https://wa.me/27604361528">WhatsApp us</a></div>
+</div>
+</header>
+<div class="main">
+<div class="band" aria-hidden="true"><div id="band">We come to you. We come to you. We come to you. We come to you.</div></div>
+<section>
+<h2>Services and prices</h2>
+<div class="grid">
+<div class="card"><h3>Normal outside wash</h3><div class="price">R100</div><ul><li>Hand wash with car shampoo</li><li>Full rinse</li><li>Wheels and tyres scrubbed</li><li>Outside windows and mirrors cleaned</li><li>Dried with a soft cloth so there are no water spots</li></ul></div>
+<div class="card"><h3>Outside wash</h3><div class="price">R130</div><ul><li>Foam gun pre-soak that lifts the dirt before anything touches your paint</li><li>Hand wash with car shampoo</li><li>Pressure gun rinse, including the wheel arches</li><li>Wheels and tyres scrubbed, with tyre shine</li><li>Bird droppings and bugs removed</li><li>Body waxing for shine and water beading</li><li>Windows and mirrors cleaned, then dried with a soft cloth</li></ul></div>
+<div class="card"><h3>Inside and out</h3><div class="price">R190</div><ul><li>Outside wash with foam and pressure rinse</li><li>Wheels and tyres scrubbed, with tyre shine</li><li>Vacuum of seats, carpets and boot</li><li>Floor mats cleaned</li><li>Dashboard, console and door panels wiped</li><li>Door jambs wiped</li><li>Inside windows and mirrors cleaned</li></ul></div>
+</div>
+<div class="card wide"><h3>Inside detailing</h3><div class="price">R250 to R900</div>
+<ul>
+<li>Full vacuum of seats, carpets and boot</li>
+<li>Seat shampoo and stain removal</li>
+<li>Leather cleaning and conditioning</li>
+<li>Carpet and floor mat shampoo</li>
+<li>Roof lining clean</li>
+<li>Dashboard, console and door panels cleaned and protected</li>
+<li>Air vents, cup holders and tight gaps detailed</li>
+<li>Steering wheel and pedals cleaned</li>
+<li>Door jambs wiped</li>
+<li>Interior windows and mirrors cleaned</li>
+<li>Pet hair removal</li>
+<li>Odour removal and freshening</li>
+</ul></div>
+<p class="note">The price of inside detailing depends on the size of your car and how dirty the inside is. Tell us what you need and we’ll give you the price before we start.</p>
+<p class="note">We don’t bring water, so please have a working tap or water supply where we wash. You pay on this page by EFT or crypto. Cash on arrival is allowed but adds R30.</p>
+</section>
+<section>
+<h2 id="book">Book and pay</h2>
+<p class="note" style="margin:-8px 0 22px">Fill in your details and pay by EFT or crypto. When we confirm your payment, you get your receipt with your reference number, car and contact details. Show it when we meet. Cash on arrival adds R30.</p>
+<form id="bk" class="form">
+<label>Service<select id="f-svc" required><option value="Normal outside wash|100">Normal outside wash – R100</option><option value="Outside wash|130">Outside wash – R130</option><option value="Inside and out|190">Inside and out – R190</option><option value="Inside detailing|250">Inside detailing – from R250</option></select></label>
+<label>Your name<input id="f-name" required autocomplete="name"></label>
+<label>Phone number<input id="f-phone" type="tel" required autocomplete="tel" pattern="[0-9+ ]{9,15}" placeholder="060 123 4567"></label>
+<label>Car name (make and model)<input id="f-car" required placeholder="Toyota Corolla"></label>
+<label>Number plate<input id="f-plate" required style="text-transform:uppercase"></label>
+<label>Area<select id="f-area"><option>Empangeni</option><option>Ngwelezane</option></select></label>
+<label>Address or landmark<input id="f-addr" required></label>
+<div class="loc"><button class="btn alt" id="f-loc" type="button">Use my map location</button><span id="f-locmsg"></span></div>
+<label>Date<input id="f-date" type="date" required></label>
+<label>Time<input id="f-time" type="time" required></label>
+<label>How will you pay?<select id="f-pay"><option value="EFT">EFT on this page</option><option value="Crypto">Crypto on this page</option><option value="Cash">Cash on arrival (+R30)</option></select></label>
+<button class="btn" type="submit">Book my wash</button>
+</form>
+<div id="pay" hidden></div>
+<div id="rcpt" hidden></div>
+</section>
+<section>
+<h2>Where we work</h2>
+<div class="areas">
+<div><b>Empangeni</b><span>Available now</span></div>
+<div><b>Ngwelezane</b><span>Available now</span></div>
+<div class="soon"><b>Richards Bay</b><span>Coming soon</span></div>
+<div class="soon"><b>Durban</b><span>Coming soon</span></div>
+</div>
+</section>
+<section>
+<h2>How it works</h2>
+<ol>
+<li><b>1</b><span>Book on this page with your contact details, car name and number plate.</span></li>
+<li><b>2</b><span>Pay by EFT or crypto, using your reference number.</span></li>
+<li><b>3</b><span>Once we confirm your payment, you get your receipt. It shows your car and contact details.</span></li>
+<li><b>4</b><span>We meet at your address. Show us the receipt and have water ready.</span></li>
+</ol>
+</section>
+<section>
+<h2>Questions</h2>
+<details><summary>Do I need to have water?</summary><p>Yes. We don’t bring water, so please have a working tap or water supply where we wash.</p></details>
+<details><summary>How do I pay?</summary><p>Book on this page, then pay by EFT or crypto using your reference number. When we see the payment, we send you a code that unlocks your receipt. It shows your car and contact details.</p></details>
+<details><summary>Can I pay cash?</summary><p>Yes, on arrival. Cash payments add R30.</p></details>
+<details><summary>What if it rains?</summary><p>We’ll call you and move your wash to the next dry day.</p></details>
+<details><summary>How long does a wash take?</summary><p>An outside wash takes about 45 minutes. Inside detailing takes longer, depending on your car.</p></details>
+</section>
+<section id="own" hidden>
+<h2>Owner: confirm a payment</h2>
+<p class="note">Check your Capitec account for the reference. Then enter it here to get the code to send the customer.</p>
+<div class="form"><label>Reference<input id="o-ref" placeholder="KT-261218-AB3K"></label><button class="btn" id="o-go" type="button">Get code</button></div>
+<div class="ref" id="o-code"></div>
+</section>
+</div>
+<footer>
+<h2>Book your wash</h2>
+<div class="btns"><a class="btn" href="tel:+27604361528">Call 060 4361 528</a><a class="btn alt" href="https://wa.me/27604361528">WhatsApp us</a></div>
+<p>kwaTembe Mobile Car Wash · Empangeni, South Africa</p>
+  </footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+var still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+var band=document.getElementById("band");
+function bandMove(){band.style.transform="translateX("+(-(scrollY*0.6)%900)+"px)"}
+if(!still){addEventListener("scroll",bandMove,{passive:true});bandMove();
+document.querySelectorAll(".card").forEach(function(c){
+c.addEventListener("pointermove",function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform="rotateY("+x*8+"deg) rotateX("+-y*8+"deg)"});
+c.addEventListener("pointerleave",function(){c.style.transform=""})})}
+try{
+var cv=document.getElementById("gl");
+var R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
+R.setPixelRatio(Math.min(devicePixelRatio,2));
+var S=new THREE.Scene(),C=new THREE.PerspectiveCamera(45,1,.1,100);C.position.z=9;
+S.add(new THREE.AmbientLight(0x4466ff,.5));
+var L1=new THREE.PointLight(0x2f7bff,4,30),L2=new THREE.PointLight(0x27d3ff,3,30);S.add(L1,L2);
+var tilt=new THREE.Group(),spin=new THREE.Group();tilt.add(spin);S.add(tilt);
+var dark=new THREE.MeshStandardMaterial({color:0x05081f,roughness:.5,metalness:.3});
+var chrome=new THREE.MeshStandardMaterial({color:0xdfe8ff,roughness:.12,metalness:.95});
+spin.add(new THREE.Mesh(new THREE.TorusGeometry(1.6,.62,32,96),dark));
+var face=new THREE.Mesh(new THREE.CylinderGeometry(1.4,1.4,.5,64),chrome);face.rotation.x=Math.PI/2;spin.add(face);
+for(var i=0;i<5;i++){var g=new THREE.Group();g.rotation.z=i*Math.PI*2/5;var sp=new THREE.Mesh(new THREE.BoxGeometry(.32,1.2,.16),chrome);sp.position.set(0,.7,.27);g.add(sp);spin.add(g)}
+var hub=new THREE.Mesh(new THREE.CylinderGeometry(.3,.3,.6,32),dark);hub.rotation.x=Math.PI/2;spin.add(hub);
+var rings=[];[3.1,3.7,4.3].forEach(function(r,k){var m=new THREE.Mesh(new THREE.TorusGeometry(r,.03,12,160),new THREE.MeshBasicMaterial({color:0x2f7bff}));m.rotation.set(k*1.1,k*.7,0);tilt.add(m);rings.push(m)});
+var bm=new THREE.MeshPhysicalMaterial({color:0x6fa0ff,transparent:true,opacity:.25,roughness:.05,clearcoat:1});
+var B=[];for(var j=0;j<30;j++){var m=new THREE.Mesh(new THREE.SphereGeometry(1,20,20),bm),sc=.1+Math.random()*.38;m.scale.setScalar(sc);m.position.set((Math.random()-.5)*16,(Math.random()-.5)*12,(Math.random()-.5)*6-1);m.userData={v:.15+Math.random()*.5,p:Math.random()*6};S.add(m);B.push(m)}
+var mx=0,my=0,cx=0,cy=0,sy=0,spun=0,narrow=false;
+function size(){R.setSize(innerWidth,innerHeight,false);C.aspect=innerWidth/innerHeight;C.updateProjectionMatrix();narrow=C.aspect<.9;tilt.scale.setScalar(narrow?.75:1);draw(0)}
+addEventListener("resize",size);
+if(!still)addEventListener("pointermove",function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+function draw(time){
+var t=time*.001,p=Math.min(scrollY/innerHeight,1.6);
+cx+=(mx-cx)*.06;cy+=(my-cy)*.06;sy+=(p-sy)*.1;
+tilt.position.set((narrow?0:2.7)+cx*.8,(narrow?-1.7:0)+sy*3-cy*.5,sy*-2);
+tilt.rotation.set(.25+cy*.5,-.7+cx*.9-sy*.8,0);
+if(!still)spun+=.012+sy*.05;spin.rotation.z=-spun;
+L1.position.set(Math.cos(t*.9)*6,Math.sin(t*.7)*4,4);
+L2.position.set(Math.sin(t*.6)*6,Math.cos(t*1.1)*4,3);
+L1.color.setHSL(.6+.06*Math.sin(t*1.3),1,.55);
+L2.color.setHSL(.54+.08*Math.sin(t*.9+2),1,.55);
+rings.forEach(function(m,k){m.rotation.x+=.004*(k+1);m.rotation.y+=.003*(k+1);m.material.color.setHSL(.6+.05*Math.sin(t*1.5+k*2),1,.35+.2*Math.sin(t*2+k))});
+B.forEach(function(m){if(!still){m.position.y+=m.userData.v*.01;if(m.position.y>6.5)m.position.y=-6.5}m.position.x+=Math.sin(t+m.userData.p)*.002});
+C.position.x=cx*.6;C.lookAt(0,0,0);
+R.render(S,C)}
+function loop(time){if(scrollY<innerHeight*1.6)draw(time);requestAnimationFrame(loop)}
+size();if(!still)requestAnimationFrame(loop);
+}catch(e){document.getElementById("gl").style.display="none"}
+})();
+</script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var SECRET="kT-7q9-Zm4x";
+function code(ref){var s=ref.trim().toUpperCase()+"|"+SECRET,h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h.toString(36).toUpperCase().padStart(6,"0").slice(-6)}
+function save(){try{localStorage.setItem("kt-booking",JSON.stringify(cur))}catch(e){}}
+function load(){try{var v=localStorage.getItem("kt-booking");return v?JSON.parse(v):null}catch(e){return null}}
+function wipe(){try{localStorage.removeItem("kt-booking")}catch(e){}}
+var n=new Date(),iso=n.getFullYear()+"-"+("0"+(n.getMonth()+1)).slice(-2)+"-"+("0"+n.getDate()).slice(-2);
+$("f-date").min=iso;
+var form=$("bk"),pay=$("pay"),rc=$("rcpt"),cur=null,pin=null;
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function show(e,quiet){e.hidden=false;if(!quiet)e.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"})}
+function mkref(){var a="ABCDEFGHJKLMNPQRSTUVWXYZ23456789",s="";for(var i=0;i<4;i++)s+=a.charAt(Math.floor(Math.random()*a.length));return "KT-"+iso.slice(2).replace(/-/g,"")+"-"+s}
+function amount(){return "R"+cur.total+(cur.from?" (starting price)":"")}
+function msg(extra){return "Booking "+cur.ref+"\n"+cur.name+" ("+cur.phone+")\nCar: "+cur.car+" – "+cur.plate+"\nService: "+cur.svc+" – "+amount()+"\nWhere: "+cur.where+(cur.pin?"\nMap: https://maps.google.com/?q="+cur.pin:"")+"\nWhen: "+cur.when+"\nPayment: "+cur.method+(extra?"\n"+extra:"")}
+function wa(label,extra){var a=el("a","btn",label);a.href="https://wa.me/27604361528?text="+encodeURIComponent(msg(extra));return a}
+function restart(){wipe();cur=null;pin=null;$("f-locmsg").textContent="";rc.hidden=true;pay.hidden=true;form.reset();form.hidden=false;show(form)}
+form.addEventListener("submit",function(e){
+e.preventDefault();
+var sv=$("f-svc").value.split("|"),m=$("f-pay").value,extra=m==="Cash"?30:0;
+cur={ref:mkref(),svc:sv[0],from:sv[0]==="Inside detailing",total:+sv[1]+extra,method:m,name:$("f-name").value.trim(),phone:$("f-phone").value.trim(),car:$("f-car").value.trim(),plate:$("f-plate").value.trim().toUpperCase(),where:$("f-area").value+", "+$("f-addr").value.trim(),when:$("f-date").value+" at "+$("f-time").value,issued:new Date().toLocaleString("en-ZA"),paid:false,pin:pin};
+save();form.hidden=true;
+if(m==="Cash")receipt();else payPanel();
+});
+function payPanel(quiet){
+pay.textContent="";pay.className="card wide";
+pay.appendChild(el("h3","","Step 2: pay "+amount()));
+pay.appendChild(el("p","note","Your payment reference:"));
+pay.appendChild(el("div","ref",cur.ref));
+if(cur.method==="EFT"){var ul=el("ul");["Bank: Capitec","Account holder: MR AS Tembe","Account number: 1626752166","Branch code: 470010","Reference: "+cur.ref].forEach(function(t){ul.appendChild(el("li","",t))});pay.appendChild(ul)}
+else pay.appendChild(el("p","note","For crypto, WhatsApp us on 060 4361 528 to get the wallet address. Quote your reference."));
+pay.appendChild(el("p","note","After you pay, send us your proof of payment on WhatsApp. When we see the money, we send you a confirmation code. Enter it below to unlock your receipt. Your booking stays saved on this phone."));
+var box=el("div","rbtns");box.appendChild(wa("Send proof of payment on WhatsApp","I have paid. Proof of payment attached."));
+var nb=el("button","btn alt","Cancel and start again");nb.type="button";nb.addEventListener("click",restart);box.appendChild(nb);pay.appendChild(box);
+var f=el("div","form");f.style.marginTop="18px";
+var lb=el("label","","Confirmation code from kwaTembe");var inp=el("input");inp.autocomplete="off";lb.appendChild(inp);f.appendChild(lb);
+var go=el("button","btn","Get my receipt");go.type="button";f.appendChild(go);pay.appendChild(f);
+var err=el("p","note","");pay.appendChild(err);
+go.addEventListener("click",function(){
+if(inp.value.trim().toUpperCase()===code(cur.ref)){cur.paid=true;cur.paidAt=new Date().toLocaleString("en-ZA");save();pay.hidden=true;receipt()}
+else err.textContent="That code doesn’t match. Check it and try again."});
+show(pay,quiet)}
+function receipt(quiet){
+var cash=cur.method==="Cash";
+rc.textContent="";rc.className="receipt";
+rc.appendChild(el("h3","",cash?"kwaTembe booking slip":"kwaTembe receipt"));
+rc.appendChild(el("div","ref",cur.ref));
+var dl=el("dl");
+var rows=[["Issued",cur.issued],["Customer",cur.name],["Phone",cur.phone],["Car",cur.car],["Number plate",cur.plate],["Service",cur.svc],["Where",cur.where],["When",cur.when],["Payment method",cur.method],["Amount",amount()]];
+if(cur.pin)rows.push(["Map pin",cur.pin]);
+if(cur.paid)rows.push(["Paid",cur.paidAt]);
+rows.forEach(function(r){dl.appendChild(el("dt","",r[0]));dl.appendChild(el("dd","",r[1]))});
+rc.appendChild(dl);
+rc.appendChild(el("div","status",cash?"Not paid yet. Pay "+amount()+" in cash when we arrive. This includes the R30 cash fee.":"Paid by "+cur.method+". Payment confirmed by kwaTembe."));
+if(cur.from)rc.appendChild(el("p","note","Inside detailing: we confirm the final price before we start. Any balance is paid after."));
+rc.appendChild(el("p","note","Show this when we meet. Please have water ready, because we don’t bring water."));
+var box=el("div","rbtns");box.appendChild(wa("Send to kwaTembe on WhatsApp"));
+var nb=el("button","btn alt","New booking");nb.type="button";nb.addEventListener("click",restart);box.appendChild(nb);
+rc.appendChild(box);show(rc,quiet)}
+$("f-loc").addEventListener("click",function(){var m=$("f-locmsg"),help="Couldn’t get your location. Type your address and send a location pin on WhatsApp.";
+if(!navigator.geolocation){m.textContent=help;return}
+m.textContent="Finding you…";
+navigator.geolocation.getCurrentPosition(function(p){pin=p.coords.latitude.toFixed(6)+","+p.coords.longitude.toFixed(6);m.textContent="Map location saved (about "+Math.round(p.coords.accuracy)+" m accuracy)."},function(){pin=null;m.textContent=help},{enableHighAccuracy:true,timeout:15000})});
+var saved=load();
+if(saved&&saved.ref){cur=saved;form.hidden=true;if(cur.method==="Cash"||cur.paid)receipt(true);else payPanel(true)}
+$("o-go").addEventListener("click",function(){var r=$("o-ref").value.trim();$("o-code").textContent=r?code(r):""});
+function own(){$("own").hidden=location.hash!=="#owner-53737880c0"}own();addEventListener("hashchange",own);
+})();
+</script>
+</body>
+  </html>
